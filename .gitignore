@@ -1,0 +1,21 @@
+# build intermediates
+build/
+src/all.asm
+src/all.sym
+__pycache__/
+*.pyc
+
+# never commit ROMs, snapshots, third-party MIDI, scratch or video
+*.rom
+*.ROM
+*.sna
+*.z80
+*.szx
+*.mid
+*.midi
+*.mp4
+*.raw
+work/
+media/
+shots/
+*_backup/
